@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+evk4_env/
+data/
+outputs/
+*.h5
+*.csv
+*.avi
+*.mp4
